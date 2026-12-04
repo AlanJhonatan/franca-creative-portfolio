@@ -9,5 +9,6 @@ import "./experiences.css";
 import "./techstack.css";
 import "./testimonials.css";
 import "./about-this.css";
+import "./contacts.css";
 import "./aside-contacts.css";
 import "./footer-label.css";

@@ -31,6 +31,7 @@ section#projects,
 section#experiences,
 section#techstack,
 section#testimonials,
+section#contacts,
 section#about-this {
   min-height: 100dvh;
 
@@ -70,6 +71,7 @@ section#about-this {
   section#experiences,
   section#techstack,
   section#testimonials,
+  section#contacts,
   section#about-this {
     padding: 2rem 1.25rem;
     min-height: 100svh;
@@ -88,6 +90,7 @@ section#projects,
 section#experiences,
 section#techstack,
 section#testimonials,
+section#contacts,
 section#about-this {
   opacity: 0;
 
