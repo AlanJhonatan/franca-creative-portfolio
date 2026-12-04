@@ -31,7 +31,7 @@ section#projects,
 section#experiences,
 section#techstack,
 section#testimonials,
-section#contacts {
+section#about-this {
   min-height: 100dvh;
 
   height: auto;
@@ -70,7 +70,7 @@ section#contacts {
   section#experiences,
   section#techstack,
   section#testimonials,
-  section#contacts {
+  section#about-this {
     padding: 2rem 1.25rem;
     min-height: 100svh;
     height: auto;
@@ -88,7 +88,7 @@ section#projects,
 section#experiences,
 section#techstack,
 section#testimonials,
-section#contacts {
+section#about-this {
   opacity: 0;
 
   animation: fade-in-on-scroll linear both;

@@ -1,0 +1,33 @@
+section#about-this {
+  color: black;
+  font-weight: medium;
+}
+
+section#about-this mark {
+  font-weight: bold;
+}
+
+section#about-this a {
+  font-weight: bold;
+}
+
+section#about-this img {
+  max-width: 100%;
+  margin-bottom: 1rem;
+}
+
+section#about-this p {
+  margin-bottom: 1rem;
+}
+
+section#about-this .story-box__image {
+  display: flex;
+  flex-direction: column;
+}
+
+section#about-this .storytelling {
+  display: flex;
+  flex-direction: column;
+
+  gap: 1rem;
+}
