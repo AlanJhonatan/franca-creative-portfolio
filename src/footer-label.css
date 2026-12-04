@@ -22,6 +22,12 @@
   font-family: monospace;
 }
 
+.footer-label a {
+  text-decoration: none;
+  color: white;
+  font-family: monospace;
+}
+
 .footer-label .marquee {
   display: flex;
   gap: 1rem;
@@ -40,7 +46,7 @@
   flex-shrink: 0;
   white-space: nowrap;
 
-  animation: marquee-effect 12s linear infinite;
+  animation: marquee-effect 17s linear infinite;
 
   /* animation-play-state: paused; */
 }
