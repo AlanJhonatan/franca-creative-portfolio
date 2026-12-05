@@ -10,7 +10,7 @@
   }
 }
 
-section.intro {
+header.intro {
   min-height: 100svh;
   height: fit-content;
 
@@ -23,6 +23,7 @@ section.intro {
   padding-top: 2rem;
   padding-bottom: 3rem;
 
+  h1,
   span,
   a {
     font-family: "Archivo Black";
@@ -40,11 +41,20 @@ section.intro {
   }
 }
 
-section.intro div.intro__inner {
+header.intro h1.intro__title {
+  display: inline;
+  margin: 0;
+}
+
+header.intro span.intro__full-cycle {
+  display: block;
+}
+
+header.intro div.intro__inner {
   max-width: 1440px;
 }
 
-section.intro span:not(.intro__dot, .intro__title) {
+header.intro span:not(.intro__dot, .intro__title) {
   /* cubic-bezier(0.25, 1, 0.5, 1) */
   animation: reveal 2s linear forwards;
   animation-delay: calc(sibling-index() * 175ms);
@@ -57,25 +67,25 @@ section.intro span:not(.intro__dot, .intro__title) {
   }
 }
 
-section.intro .webmaster-link {
+header.intro .webmaster-link {
   img {
     display: inline;
     max-width: 3.25rem;
   }
 }
 
-section.intro span:not(.intro__dot, .intro__title) {
+header.intro span:not(.intro__dot, .intro__title) {
   opacity: 0;
 
   transition: opacity 0.2s linear;
 }
 
-section.intro span.intro__dot {
+header.intro span.intro__dot {
   margin: 0 1.2rem;
 }
 
 @media (max-width: 767px) {
-  section.intro {
+  header.intro {
     padding: 1rem;
 
     height: 100svh;
@@ -84,7 +94,16 @@ section.intro span.intro__dot {
     align-items: center;
   }
 
-  section.intro div.intro__inner {
+  header.intro h1.intro__title {
+  display: inline;
+  margin: 0;
+}
+
+header.intro span.intro__full-cycle {
+  display: block;
+}
+
+header.intro div.intro__inner {
     width: 100%;
     height: 100%;
 
@@ -95,7 +114,7 @@ section.intro span.intro__dot {
     white-space: nowrap;
   }
 
-  section.intro span {
+  header.intro span {
     font-size: 3rem;
     line-height: 115%;
 
@@ -104,20 +123,20 @@ section.intro span.intro__dot {
     }
   }
 
-  section.intro span.intro__title {
+  header.intro .intro__title {
     margin-bottom: 1.35rem;
   }
 
-  section.intro span.intro__dot {
+  header.intro span.intro__dot {
     display: none;
   }
 
-  section.intro span:not(.intro__title),
-  section.intro a {
+  header.intro span:not(.intro__title),
+  header.intro a {
     font-size: 2.1rem;
   }
 
-  section.intro .webmaster-link img {
+  header.intro .webmaster-link img {
     max-width: 2rem;
   }
 }
