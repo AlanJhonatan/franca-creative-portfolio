@@ -94,16 +94,7 @@ header.intro span.intro__dot {
     align-items: center;
   }
 
-  header.intro h1.intro__title {
-  display: inline;
-  margin: 0;
-}
-
-header.intro span.intro__full-cycle {
-  display: block;
-}
-
-header.intro div.intro__inner {
+  header.intro div.intro__inner {
     width: 100%;
     height: 100%;
 
@@ -114,6 +105,7 @@ header.intro div.intro__inner {
     white-space: nowrap;
   }
 
+  header.intro h1,
   header.intro span {
     font-size: 3rem;
     line-height: 115%;
@@ -124,6 +116,7 @@ header.intro div.intro__inner {
   }
 
   header.intro .intro__title {
+    font-size: clamp(2.1rem, 11vw, 3rem);
     margin-bottom: 1.35rem;
   }
 
