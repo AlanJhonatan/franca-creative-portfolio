@@ -18,6 +18,7 @@ My personal portfolio, built with a **Brutalist** aesthetic inspired by early we
 
 ## Roadmap / Next Steps
 
+- [ ] **SEO & Custom Domain:** Add `<link rel="canonical" />` and `og:url` meta tags once the custom domain is configured.
 - [ ] **Accessibility (a11y):** Improve keyboard navigation, focus states, semantic landmarks, and achieve stronger **WCAG** compliance.
 - [ ] **CMS Integration:** Connect a headless CMS (such as **Strapi**) to manage projects, experiences, and content dynamically.
 - [ ] **Custom Static Build Script:** Create a custom build script to pull data from the CMS and generate **static HTML** while keeping the zero-JS runtime.
