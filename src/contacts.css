@@ -18,11 +18,13 @@ section#contacts .contact-card {
   text-decoration: none;
   box-shadow: 4px 4px 0 black;
 
-  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.1s ease;
+  transition:
+    transform 0.1s ease,
+    box-shadow 0.1s ease,
+    background-color 0.1s ease;
 }
 
 section#contacts .contact-card:hover {
-  background-color: #ffff00;
   transform: translate(-2px, -2px);
   box-shadow: 6px 6px 0 black;
 }
