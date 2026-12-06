@@ -12,11 +12,11 @@ section#contacts .contact-card {
   gap: 1rem;
 
   padding: 1rem 1.25rem;
-  border: 2px solid black;
-  background-color: white;
-  color: black;
+  border: 2px solid var(--color-black);
+  background-color: var(--color-white);
+  color: var(--color-black);
   text-decoration: none;
-  box-shadow: 4px 4px 0 black;
+  box-shadow: 4px 4px 0 var(--color-black);
 
   transition:
     transform 0.1s ease,
@@ -26,25 +26,25 @@ section#contacts .contact-card {
 
 section#contacts .contact-card:hover {
   transform: translate(-2px, -2px);
-  box-shadow: 6px 6px 0 black;
+  box-shadow: 6px 6px 0 var(--color-black);
 }
 
 section#contacts .contact-card:active {
   transform: translate(2px, 2px);
-  box-shadow: 2px 2px 0 black;
+  box-shadow: 2px 2px 0 var(--color-black);
 }
 
 section#contacts .contact-card__label {
-  background-color: blue;
-  color: white;
-  font-family: monospace;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-mono);
   font-weight: bold;
   font-size: 0.85rem;
   padding: 0.2rem 0.5rem;
 }
 
 section#contacts .contact-card__value {
-  font-family: monospace;
+  font-family: var(--font-mono);
   font-weight: bold;
   word-break: break-word;
 }

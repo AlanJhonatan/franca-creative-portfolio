@@ -35,8 +35,8 @@ main {
 
   background-image: repeating-linear-gradient(
     90deg,
-    blue 0px,
-    blue 12px,
+    var(--color-primary) 0px,
+    var(--color-primary) 12px,
     transparent 12px,
     transparent 15px
   );

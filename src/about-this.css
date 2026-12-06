@@ -1,5 +1,5 @@
 section#about-this {
-  color: black;
+  color: var(--color-black);
   font-weight: medium;
 }
 

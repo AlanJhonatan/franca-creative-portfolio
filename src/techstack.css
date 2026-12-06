@@ -7,8 +7,8 @@ section#techstack {
   padding: 0.2rem 0.5rem;
   margin-bottom: 1rem;
 
-  background-color: blue;
-  color: white;
+  background-color: var(--color-primary);
+  color: var(--color-white);
 }
 
 #techstack .techstack-grid {
@@ -23,8 +23,8 @@ section#techstack {
     padding: 0.2rem 0.5rem;
     margin-bottom: 0.2rem;
 
-    background-color: blue;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
   }
 
   .techstack-item__row {
@@ -35,12 +35,12 @@ section#techstack {
 
     padding: 0.2rem 0.5rem;
 
-    font-family: monospace;
+    font-family: var(--font-mono);
     color: #808080;
 
     &:hover {
-      background: blue;
-      color: white;
+      background: var(--color-primary);
+      color: var(--color-white);
       cursor: grab;
       font-weight: bold;
     }

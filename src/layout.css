@@ -22,8 +22,8 @@ mark {
 }
 
 ::selection {
-  background-color: #ffff00;
-  color: black;
+  background-color: var(--color-accent);
+  color: var(--color-black);
 }
 
 section#about-me,
@@ -42,8 +42,8 @@ section#about-this {
   div.section__title {
     width: fit-content;
 
-    background-color: blue;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
 
     padding: 0.2rem 0.85rem;
     margin-bottom: 2rem;
@@ -51,8 +51,8 @@ section#about-this {
     h2 {
       width: fit-content;
 
-      background-color: blue;
-      color: white;
+      background-color: var(--color-primary);
+      color: var(--color-white);
     }
   }
 }
